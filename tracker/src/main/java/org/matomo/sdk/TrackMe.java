@@ -14,8 +14,8 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * This objects represents one query to Matomo.
- * For each event send to Matomo a TrackMe gets created, either explicitly by you or implicitly by the Tracker.
+ * This object represents one query to Matomo.
+ * For each event sent to Matomo a TrackMe gets created, either explicitly by you or implicitly by the Tracker.
  */
 public class TrackMe {
     private static final int DEFAULT_QUERY_CAPACITY = 14;

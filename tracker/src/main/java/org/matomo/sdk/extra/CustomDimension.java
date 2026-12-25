@@ -46,7 +46,7 @@ public class CustomDimension {
      */
     public static boolean setDimension(@NonNull TrackMe trackMe, int dimensionId, @Nullable String dimensionValue) {
         if (dimensionId < 1) {
-            Timber.tag(TAG).e("dimensionId should be great than 0 (arg: %d)", dimensionId);
+            Timber.tag(TAG).e("dimensionId should be greater than 0 (arg: %d)", dimensionId);
             return false;
         }
         if (dimensionValue != null && dimensionValue.length() > 255) {

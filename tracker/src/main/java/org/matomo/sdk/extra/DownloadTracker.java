@@ -36,7 +36,7 @@ public class DownloadTracker {
          * Does your {@link Extra} implementation do work intensive stuff?
          * Network? IO?
          *
-         * @return true if this should be run async and on a sepperate thread.
+         * @return true if this should be run async and on a separate thread.
          */
         boolean isIntensiveWork();
 
@@ -86,7 +86,7 @@ public class DownloadTracker {
         }
 
         /**
-         * Custom exta identifier. Supply your own \o/.
+         * Custom extra identifier. Supply your own \o/.
          */
         @SuppressWarnings("unused")
         abstract class Custom implements Extra {
@@ -156,7 +156,7 @@ public class DownloadTracker {
         // We can only get referrer information if we are tracking our own app download.
         final boolean delay = mInternalTracking && INSTALL_SOURCE_GOOGLE_PLAY.equals(mPackMan.getInstallerPackageName(mPkgInfo.packageName));
         if (delay) {
-            // Delay tracking incase we were called from within Application.onCreate
+            // Delay tracking in case we were called from within Application.onCreate
             Timber.tag(TAG).d("Google Play is install source, deferring tracking.");
         }
         final Thread trackTask = new Thread(() -> {

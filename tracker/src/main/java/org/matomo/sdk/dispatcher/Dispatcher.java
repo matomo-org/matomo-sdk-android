@@ -34,7 +34,7 @@ public interface Dispatcher {
     void setConnectionTimeOut(int timeOut);
 
     /**
-     * Packets are collected and dispatched in batches, this intervals sets the pause between batches.
+     * Packets are collected and dispatched in batches, this interval sets the pause between batches.
      *
      * @param dispatchInterval in milliseconds
      */
@@ -44,7 +44,7 @@ public interface Dispatcher {
 
     /**
      * Packets are collected and dispatched in batches. This boolean sets if post must be
-     * gzipped or not. Use of gzip needs mod_deflate/Apache ou lua_zlib/NGINX
+     * gzipped or not. Use of gzip needs mod_deflate/Apache or lua_zlib/NGINX
      *
      * @param dispatchGzipped boolean
      */
