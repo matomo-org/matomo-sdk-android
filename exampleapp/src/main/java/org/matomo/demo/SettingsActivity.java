@@ -48,7 +48,7 @@ public class SettingsActivity extends Activity {
             }
         });
 
-        // out out
+        // opt out
         CheckBox optOut = findViewById(R.id.optOutCheckbox);
         optOut.setChecked(((MatomoApplication) getApplication()).getTracker().isOptOut());
         optOut.setOnClickListener(new View.OnClickListener() {
